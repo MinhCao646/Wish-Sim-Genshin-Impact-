@@ -23,8 +23,8 @@ int main(){
     render.OutputFrame(buffer, 2, 9);
     render.OutputAnotherStuff("Press [Space] to roll", 2, 21);
     render.OutputAnotherStuff("Press [Q] to quit", 2, 22);
-    render.OutputAnotherStuff("max: " + ui.PadString(std::to_string(data.max), 3), 2, 25);
-    render.OutputAnotherStuff("min: " + ui.PadString(std::to_string(data.min), 3), 2, 26);
+    ///render.OutputAnotherStuff("max: " + ui.PadString(std::to_string(data.max), 3), 2, 25);
+    ///render.OutputAnotherStuff("min: " + ui.PadString(std::to_string(data.min), 3), 2, 26);
 
     while (true)
     {
