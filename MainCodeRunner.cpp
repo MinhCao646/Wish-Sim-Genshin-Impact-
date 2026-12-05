@@ -7,7 +7,7 @@
 int main(){
     Loader lda;
     DataLoader data = lda.loadedData("ParameterData");
-    std::cout << "\nmax: " << data.max << " min: " << data.min;
+    ///std::cout << "\nmax: " << data.max << " min: " << data.min;
     CharacterPull pull = CharacterPull(data.max, data.min);
     ParseInput in;
     FrameBuilder frame = FrameBuilder();
